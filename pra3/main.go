@@ -31,8 +31,6 @@ func main() {
 
 	fmt.Println("Is balanced tree :",IsBalancedTree(tree))
 	fmt.Println("Maximum diameter :",MaxDiameter(tree))
-
-	fmt.Println("Max sum :",GetSum(tree))
 }
 
 
